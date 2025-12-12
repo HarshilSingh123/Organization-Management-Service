@@ -1,0 +1,1 @@
+See architecture.png for a simple diagram.
